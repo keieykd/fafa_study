@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>糯米的健康小手帳｜給發發・最終版</title>
+<style>
+/* VOICE 溫柔、日常，給家人看的看診小抄
+   IDEA 貓咪健康手帳：一張張圓角小卡，像寵物醫院發的衛教卡
+   PICTURE 糯米本貓（橘白短腿貓）抱著小手冊坐在橘色帶上
+   COLOUR 白底、糯米橘主色、薄荷綠輔色、莓紅只用在警訊
+   TYPE Huninn 粉圓（標題）+ Noto Sans TC（內文）
+   LAYOUT 手機：標題、貓、重點卡往下排；平板以上多欄卡片 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1e1612);--ink:light-dark(#3a2a20,#f6ece4);--soft:light-dark(#6e594b,#cdb8a9);--or:#f08a3c;--orl:light-dark(#fff1e4,#3a271a);--mint:light-dark(#1b7356,#5cc9a3);--mintl:light-dark(#e6f6ef,#183027);--red:light-dark(#b8284c,#ff7d98);--redl:light-dark(#fde9ee,#3a1a22);--yel:light-dark(#8a5a10,#f2c15b);--yell:light-dark(#fff6dc,#33290f);--card:light-dark(#ffffff,#2a201a);--line:light-dark(#f1e2d4,#3d2f26)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Huninn","Noto Sans TC",sans-serif;font-weight:400;line-height:1.15;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(24px,5.5vw,30px);margin-bottom:14px}
+h3{font-size:19px;margin-bottom:4px}
+p{margin:0 0 8px}
+.wrap{max-width:980px;margin:0 auto;padding:0 max(16px,4vw)}
+.band{padding-block:clamp(28px,5vw,52px)}
+.card{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:18px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.chip{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:999px;white-space:nowrap}
+.muted{color:var(--soft);font-size:15px}
+.nw{white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif}h1,h2,h3,.total strong,.steps .n{font-family:system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;font-weight:750}.quicknav{background:var(--card);border-bottom:1px solid var(--line);padding:12px 0}.quicknav .wrap{display:flex;flex-wrap:wrap;gap:7px}.quicknav a{font-size:14px;font-weight:700;color:var(--ink);background:var(--orl);border-radius:999px;padding:5px 11px;text-decoration:none}.extra{background:var(--card);padding:14px 16px;border:1px solid var(--line);border-radius:16px;margin-top:14px}.extra summary{font-weight:700;cursor:pointer}.extra[open] summary{margin-bottom:10px}.extra p{margin-bottom:8px}.history{padding-left:20px;margin:0}.history li{margin:6px 0}.doctor{margin-top:16px}.doctor p{font-size:15px}.doctor button{font:inherit;font-weight:700;color:var(--mint);background:var(--mintl);border:1px solid var(--mint);border-radius:12px;padding:9px 15px;cursor:pointer}.progress-bar{height:8px;border-radius:20px;background:var(--line);margin:8px 0 15px;overflow:hidden}.progress-bar span{height:100%;width:0;display:block;background:var(--mint);transition:width .18s}.total small{display:block;margin-top:5px;color:var(--soft)}.total strong{white-space:normal!important}section{scroll-margin-top:12px}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+@media(max-width:640px){.hero .wrap{grid-template-columns:1fr!important;position:relative}.hero .cat{max-width:118px!important;margin:0 auto 8px!important}.hero h1{padding-right:0}.hero .key{margin-bottom:0}.band{padding-block:23px!important}.card{padding:15px}.lt .dot{width:29px!important;height:29px!important}.lt{grid-template-columns:29px minmax(0,1fr)!important}.cost table{font-size:14px!important}.cost td,.cost th{padding:9px 4px!important}.cost td.p{white-space:normal!important}.quicknav a{font-size:13px}.total strong{font-size:25px!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{.quicknav,button{display:none}.band{padding-block:12px!important}.cat .bob{animation:none!important}}
+</style></head>
+<body>
+
+<style>
+.hero{background:light-dark(var(--or),#4a2a14);padding-top:clamp(24px,5vw,44px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:12px;align-items:end}
+.hero h1{font-size:clamp(34px,8vw,52px);color:light-dark(#3a1f0c,#ffe2c8)}
+.hero .date{font-size:15px;margin:8px 0 18px;color:light-dark(#4a2a12,#f0c9a5)}
+.cat{width:100%;max-width:340px;height:auto;display:block;margin-inline:auto}
+.cat .bob{animation:bob 3.2s ease-in-out 3}
+@keyframes bob{50%{transform:translateY(-4px)}}
+.key{background:var(--card);color:var(--ink);border-radius:22px;padding:16px 18px;margin-bottom:22px;box-shadow:0 4px 0 light-dark(#c9662a,#24150b)}
+.key b{color:light-dark(#b4471a,#ffb27a)}
+.key ul{margin:6px 0 0;padding-left:1.2em}
+.key li{margin:2px 0}
+@media(max-width:640px){.hero .wrap{grid-template-columns:1fr}.cat{max-width:230px;margin-top:-6px}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>糯米的健康小手帳</h1>
+      <p class="date">給發發的 3 分鐘筆記 ♡・2026/12/07</p>
+      <div class="key">
+        <strong>依目前狀況，先安排 <b>1～3 天內</b>一般門診，<b>驗大便找原因</b>。</strong>
+        <ul>
+          <li>精神、食慾、喝水、尿尿都正常</li>
+          <li>優先排除毛滴蟲；用藥後菌相改變也有可能</li>
+          <li>驗大便＋毛滴蟲 PCR 最重要</li><li>糯米初診先備 <strong>NT$2,500～4,000</strong>（預算，非報價）</li>
+        </ul>
+      </div>
+    </div>
+    <svg class="cat" viewBox="0 0 340 300" role="img" aria-label="橘白色短腿貓糯米抱著小手冊">
+      <defs>
+        <g id="paw"><ellipse cx="0" cy="6" rx="9" ry="7"/><circle cx="-9" cy="-5" r="3.6"/><circle cx="-3" cy="-9" r="3.6"/><circle cx="4" cy="-9" r="3.6"/><circle cx="10" cy="-5" r="3.6"/></g>
+      </defs>
+      <circle cx="170" cy="166" r="124" fill="#ffe6cf"/>
+      <g fill="#ffd2ad" opacity=".7"><use href="#paw" x="34" y="56"/><use href="#paw" x="304" y="44" transform="rotate(20 304 44)"/><use href="#paw" x="22" y="210"/></g>
+      <ellipse cx="170" cy="292" rx="120" ry="10" fill="#c9662a" opacity=".45"/>
+      <g class="bob">
+        <path d="M255 255c40-10 52-50 30-70-12-11-26 0-16 10 10 12 4 34-22 42z" fill="#e47a2f"/>
+        <ellipse cx="170" cy="225" rx="92" ry="70" fill="#f7a463"/>
+        <path d="M120 200c10 40 90 40 100 0 6 30-4 78-50 78s-56-48-50-78z" fill="#fff"/>
+        <ellipse cx="125" cy="284" rx="22" ry="11" fill="#fff"/><ellipse cx="215" cy="284" rx="22" ry="11" fill="#fff"/>
+        <path d="M95 92 88 30l52 34zM245 92l7-62-52 34z" fill="#f7a463"/>
+        <path d="M102 80 98 46l26 20zM238 80l4-34-26 20z" fill="#ffc2cf"/>
+        <ellipse cx="170" cy="118" rx="86" ry="72" fill="#f7a463"/>
+        <path d="M156 54v14M170 50v18M184 54v14" stroke="#e47a2f" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <path d="M170 124c-28 0-46 14-46 34 0 20 20 30 46 30s46-10 46-30c0-20-18-34-46-34z" fill="#fff"/>
+        <ellipse cx="136" cy="112" rx="9" ry="11" fill="#3a2a20"/><ellipse cx="204" cy="112" rx="9" ry="11" fill="#3a2a20"/>
+        <circle cx="139" cy="108" r="3" fill="#fff"/><circle cx="207" cy="108" r="3" fill="#fff"/>
+        <path d="M163 134h14l-7 8z" fill="#f3859c"/>
+        <path d="M170 142c-4 8-14 8-16 2M170 142c4 8 14 8 16 2" stroke="#3a2a20" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <ellipse cx="112" cy="140" rx="12" ry="7" fill="#ffb3c1" opacity=".85"/><ellipse cx="228" cy="140" rx="12" ry="7" fill="#ffb3c1" opacity=".85"/>
+        <g stroke="#c98a5e" stroke-width="2" stroke-linecap="round"><path d="M98 132 70 126M98 140 72 144M242 132l28-6M242 140l26 4"/></g>
+        <rect x="138" y="190" width="64" height="74" rx="8" fill="#2f9e7a" transform="rotate(-6 170 227)"/>
+        <rect x="146" y="200" width="48" height="56" rx="5" fill="#fff" transform="rotate(-6 170 227)"/>
+        <g stroke="#2f9e7a" stroke-width="4" stroke-linecap="round" transform="rotate(-6 170 227)"><path d="M154 214h32M154 228h32M154 242h20"/></g>
+        <ellipse cx="142" cy="236" rx="16" ry="11" fill="#f7a463" stroke="#e47a2f" stroke-width="3"/><ellipse cx="198" cy="230" rx="16" ry="11" fill="#f7a463" stroke="#e47a2f" stroke-width="3"/>
+      </g>
+    </svg>
+  </div>
+</header>
+<nav class="quicknav" aria-label="快速跳轉"><div class="wrap">
+<a href="#now">現在狀況</a><a href="#why">可能原因</a><a href="#vet">看診</a><a href="#cost">費用</a><a href="#when">警訊</a><a href="#bring">準備</a></div></nav>
+
+<style>
+.status{background:var(--orl)}
+.g3{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.st h3{display:flex;align-items:center;gap:8px}
+.st .ic{width:34px;height:34px;flex:none}
+.st .when{font-size:15px;color:var(--soft);margin-bottom:6px}
+.ok{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.ok span{background:var(--mintl);color:var(--mint);font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px}
+</style>
+<section class="band status" id="now">
+  <div class="wrap">
+    <h2>糯米現在怎麼了</h2>
+    <div class="g3">
+      <div class="card st">
+        <h3><svg class="ic" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#f7a463"/><path d="M9 20c0-6 4-10 8-10s8 4 8 10c0 3-4 5-8 5s-8-2-8-5z" fill="#fff"/></svg>持續軟便</h3>
+        <p class="when">10 月中開始，快兩個月了</p>
+        <p>一天 1～2 次，軟軟的條狀，不是水便。12/7 早上整段都軟，最後有 1～2 滴鮮紅血。</p>
+      </div>
+      <div class="card st">
+        <h3><svg class="ic" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#ffc2cf"/><path d="M17 7c4 6 7 10 7 14a7 7 0 0 1-14 0c0-4 3-8 7-14z" fill="#d94164"/></svg>偶爾帶一點血</h3>
+        <p class="when">大約一年前開始</p>
+        <p>大便本身正常，但大約一個多月一次，表面會帶一點鮮血。</p>
+      </div>
+      <div class="card st">
+        <h3><svg class="ic" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#cfeee2"/><path d="M10 18h4M12 13l3 3M12 23l3-3M20 12c5 2 5 10 0 12" stroke="#1b7356" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg>像咳嗽的發作</h3>
+        <p class="when">11/28、12/6 各有一次</p>
+        <p>12/6 呼嚕時突然趴低、伸脖子、咳咳聲，約數十秒後恢復。睡覺時呼吸 23 次／分鐘。仍需獸醫辨別是咳嗽或乾嘔。</p>
+      </div>
+    </div>
+    <div class="ok"><span>精神 正常</span><span>食慾 正常</span><span>喝水 正常</span><span>尿尿 正常</span><span>體重 3.2 kg（12/6）</span></div>
+    <p class="muted" style="margin-top:12px">另外：11/29 吃完乾糧後吐過一次（吐出飼料）。</p>
+  </div>
+</section>
+
+<style>
+.lights{display:grid;gap:12px}
+.lt{display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;align-items:start;border-radius:20px;padding:16px}
+.lt .dot{width:48px;height:48px;border-radius:50%}
+.lt ul{margin:4px 0 0;padding-left:1.2em}
+.g{background:var(--mintl)}.g .dot{background:var(--mint)}
+.y{background:var(--yell)}.y .dot{background:#f2b33d}.y h3{color:var(--yel)}
+.r{background:var(--redl)}.r .dot{background:var(--red)}.r h3{color:var(--red)}
+</style>
+<section class="band" id="when">
+  <div class="wrap">
+    <h2>什麼時候要馬上看醫生</h2>
+    <div class="lights">
+      <div class="lt g"><span class="dot"></span><div><h3>現在：1～3 天內一般門診</h3><p>精神好、有吃有喝、只有一點點血。</p></div></div>
+      <div class="lt y"><span class="dot"></span><div><h3>有任何一項，當天打給醫生</h3><ul><li>血變多，或每次大便都有血</li><li>大便次數明顯變多，或水便超過一天</li><li>食慾變差</li><li>又吐了</li></ul></div></div>
+      <div class="lt r"><span class="dot"></span><div><h3>有任何一項，立刻去急診</h3><ul><li>很多血，或黑色像柏油的大便</li><li>一直吐、沒精神、牙齦發白</li><li>脫水、肚子痛</li><li>蹲貓砂很久尿不出來</li><li>呼吸很吃力、張嘴喘、舌頭或牙齦發紫</li></ul></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cause .lvl{margin-bottom:8px}
+.l1{background:var(--or);color:#3a1f0c}
+.l2{background:var(--yell);color:var(--yel)}
+.cause .why{font-size:15px;color:var(--soft)}
+.note{margin-top:14px;padding:14px 16px;border-radius:18px;background:var(--mintl);font-size:15px}
+</style>
+<section class="band" id="why" style="padding-top:0">
+  <div class="wrap">
+    <h2>可能的原因</h2>
+    <div class="grid">
+      <div class="card cause">
+        <span class="chip lvl l1">最可能之一</span>
+        <h3>腸道小寄生蟲</h3>
+        <p>特別是「毛滴蟲」，普通糞檢可能漏掉，需要專門 PCR；一般糞檢陰性不能排除。</p>
+        <p class="why">為什麼懷疑：兩隻來自同一個貓舍，約 11 月初起共用砂盆；軟便用藥時改善、停藥約 2～3 天復發（藥名未知）。寵愛 PLUS 不涵蓋毛滴蟲或 Giardia。</p>
+      </div>
+      <div class="card cause">
+        <span class="chip lvl l1">最可能之一</span>
+        <h3>用藥後腸道菌相改變</h3>
+        <p>10/4 感冒治療一週後開始軟便，當時有抗生素、抗病毒、益生菌、止吐藥。</p>
+        <p class="why">時間上有關聯，但不能確定是哪種藥，也不能解釋一年前的鮮血。</p>
+      </div>
+      <div class="card cause">
+        <span class="chip lvl l2">蟲排除後再查</span>
+        <h3>對食物敏感，或大腸慢性發炎</h3>
+        <p class="why">即使飲食沒換也可能發生。排除感染後，與醫師討論完整單一水解蛋白或新蛋白飲食至少 2 週，必要時更久。</p>
+      </div>
+      <div class="card cause">
+        <span class="chip lvl l2">看診時順便查</span>
+        <h3>屁屁或直腸的小問題</h3>
+        <p>可以解釋「大便正常卻偶爾帶血」這一年的狀況。</p>
+        <p class="why">確認方法：醫師檢查肛周、腹部，必要時進一步評估直腸。</p>
+      </div>
+    </div>
+    <p class="note"><strong>不能認定是貝果傳染。</strong>兩隻來自同一貓舍，貝果便便正常也可能帶原。以上是待排查的方向，不是確診。</p>
+  </div>
+</section>
+
+<style>
+.todo{background:var(--mintl)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start}
+.steps .n{width:44px;height:44px;border-radius:50%;background:var(--mint);color:light-dark(#fff,#10241c);font:22px/44px "Huninn",sans-serif;text-align:center}
+.doc{font-size:14px;color:var(--soft);margin-top:4px}
+.todo h3.sub{font-size:21px;margin:22px 0 10px}
+.after{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.after .card,.tell{border-color:transparent}
+.tell{margin-top:12px}
+.tell ul{margin:6px 0 0;padding-left:1.2em}
+</style>
+<section class="band todo" id="vet">
+  <div class="wrap">
+    <h2>看醫生要做什麼</h2>
+    <ol class="steps">
+      <li><span class="n">1</span><div class="card"><h3>醫生看看、摸摸</h3><p>包含肛周、腹部及必要時直腸檢查。也請醫師聽肺音、看咳嗽樣發作影片及詢問 11/29 嘔吐。</p></div></li>
+      <li><span class="n">2</span><div class="card"><h3>驗大便</h3><p>顯微鏡找蟲、Giardia 抗原快篩，再加<strong>送實驗室的毛滴蟲專門檢驗</strong>。貝果也一起驗一般檢查。</p><p class="doc">給醫生看：抹片、硫酸鋅離心漂浮、梨形鞭毛蟲抗原、毛滴蟲 PCR</p></div></li>
+      <li><span class="n">3</span><div class="card"><h3>問要不要抽血</h3><p>過去一年偶爾帶血，可以做基本血液檢查（血球、肝腎功能），當作健康基準。</p></div></li>
+      <li><span class="n">4</span><div class="card"><h3>查之前兩次的藥</h3><p>10/4 看喉嚨、10 月中下旬看軟便，請醫院查藥名。</p></div></li>
+    </ol>
+    <div class="card tell"><h3>記得告訴醫生</h3><ul>
+      <li>兩隻來自同一個貓舍，11 月初起共用貓砂、互相舔毛</li>
+      <li>貝果到家後還沒點驅蟲藥</li>
+      <li>12/1 起乾糧有一半換成 GI Biome 處方飼料</li>
+    </ul></div>
+    <h3 class="sub">驗完之後</h3>
+    <div class="after">
+      <div class="card"><h3>驗到蟲</h3><p>由獸醫結合症狀解讀陽性結果，再決定治療。毛滴蟲藥 ronidazole 有神經毒性風險，勿自行使用；貝果是否治療需個別判斷。</p></div>
+      <div class="card"><h3>沒驗到蟲</h3><p>先看採樣品質，必要時複驗。再依醫師安排完整單一水解或新蛋白飲食，不加零食，至少 2 週；無改善討論超音波等檢查。GI Biome 混食並非排除飲食試驗。</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cost table{width:100%;border-collapse:collapse;font-size:15px}
+.cost th,.cost td{padding:10px 8px;border-bottom:2px solid var(--line);text-align:left;vertical-align:top}
+.cost tr:last-child td{border-bottom:0}
+.cost th{font-size:14px;color:var(--soft);font-weight:700}
+.cost td.p{text-align:right;white-space:nowrap;font-weight:700}
+.cost td small{display:block;font-weight:400;color:var(--soft);font-size:14px}
+.total{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));margin-top:16px}
+.total div{background:var(--orl);border-radius:18px;padding:14px 16px}
+.total strong{display:block;font:clamp(24px,6vw,30px)/1.2 "Huninn",sans-serif;color:light-dark(#b4471a,#ffb27a);white-space:nowrap}
+</style>
+<section class="band cost" id="cost">
+  <div class="wrap">
+    <h2>費用大概多少</h2>
+    <div class="card" style="padding:6px 12px">
+      <table>
+        <thead><tr><th>項目</th><th style="text-align:right">參考價格</th></tr></thead>
+        <tbody>
+          <tr><td>掛號＋看診</td><td class="p">350～700 元</td></tr>
+          <tr><td>一般驗大便（每隻）</td><td class="p">200～300 元</td></tr>
+          <tr><td>Giardia 抗原快篩</td><td class="p">問醫院</td></tr>
+          <tr><td>毛滴蟲 PCR<small>公開實驗室單項價</small></td><td class="p">800～1,500 元</td></tr><tr><td>Giardia PCR<small>不同於抗原快篩</small></td><td class="p">800～1,500 元</td></tr>
+          <tr><td>抽血（血球＋生化）<small>依實際項目報價</small></td><td class="p">問醫院</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="total">
+      <div>糯米第一次（不含抽血）<strong>約 2,500～4,000 元</strong></div>
+      <div>加抽血<strong>另計</strong><small>依實際需要的血球與生化項目報價。</small></div>
+      <div>貝果基礎門診及糞檢<strong>約 550～1,000 元</strong><small>同次看診是否另收掛號診察，依醫院。</small></div>
+    </div>
+    <p class="muted" style="margin-top:12px">初診預算含糯米基本門診、糞檢及兩種原蟲檢驗的準備金額，非固定價格。新北公會 2022 核備價；中興大學 2026 每項 PCR 800 元、百衛 2024 每項 1,500 元，均為實驗室價格。採樣、運送、醫師判讀、治療與複檢另計。</p><details class="extra"><summary>兩隻貓一起驗的費用試算</summary><p>兩貓基本門診糞檢＋糯米兩項 PCR：2,700～3,600 元。</p><p>兩貓各做兩項 PCR：4,300～5,200 元。</p><p class="muted">以上用中興大學每項 800 元加總，未含送檢等附加費。貝果可先基礎糞檢，PCR 視糯米結果及醫師評估。</p></details>
+  </div>
+</section>
+
+<style>
+.home{background:var(--orl)}
+.dd{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.dd ul{margin:6px 0 0;padding-left:1.2em}
+.dd li{margin:4px 0}
+.yes h3{color:var(--mint)}.no h3{color:var(--red)}
+</style>
+<section class="band home" id="home">
+  <div class="wrap">
+    <h2>看醫生之前，在家這樣做</h2>
+    <div class="dd">
+      <div class="card yes"><h3>要做</h3><ul>
+        <li>維持目前飲食及飲水，不必禁食，不再自行換食</li>
+        <li>每天幫大便拍照，記一下有沒有血</li>
+        <li>兩隻貓分開吃飯，每天清貓砂</li>
+      </ul></div>
+      <div class="card no"><h3>不要做</h3><ul>
+        <li>不要自行新增止瀉藥、抗生素或益生菌</li>
+        <li>不要給家裡或貝果剩下的藥</li>
+        <li>不要給新的零食或罐頭</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cough{background:var(--mintl)}
+.cough .dd .card{border-color:transparent}
+</style>
+<section class="band cough" id="cough">
+  <div class="wrap">
+    <h2>如果又出現「像咳嗽」的發作</h2>
+    <div class="dd">
+      <div class="card yes"><h3>這樣做</h3><ul>
+        <li>馬上停止摸牠，讓牠自己找姿勢</li>
+        <li>從側面錄影，要拍到肚子，聲音也要錄</li>
+        <li>結束後觀察呼吸是否恢復、牙齦是否呈粉紅色，不要強行掰嘴</li>
+      </ul></div>
+      <div class="card no"><h3>不要做</h3><ul>
+        <li>不要拍背、按摩喉嚨</li>
+        <li>不要餵水、化毛膏或藥</li>
+        <li>不要把手指伸進嘴巴</li>
+      </ul></div>
+    </div>
+    <p class="muted" style="margin-top:12px">若短暫發作後完全恢復，可在近日門診給醫師看影片；若發作變頻繁或無法恢復，應儘快聯絡醫院。呼吸很吃力、張嘴喘、牙齦或舌頭發紫，就去急診。</p>
+  </div>
+</section>
+
+<style>
+.bring{list-style:none;padding:0;margin:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.bring label{display:flex;gap:12px;align-items:center;min-height:52px;padding:10px 14px;border:2px solid var(--line);border-radius:16px;background:var(--card);cursor:pointer}
+.bring input{appearance:none;width:26px;height:26px;flex:none;border:2.5px solid var(--or);border-radius:8px;display:grid;place-content:center;margin:0}
+.bring input:checked{background:var(--or)}
+.bring input:checked::after{content:"";width:12px;height:7px;border:3px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translateY(-2px)}
+.bring input:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+.bring input:checked+span{color:var(--soft);text-decoration:line-through}
+footer{padding:26px 0 40px;font-size:15px;color:var(--soft)}
+footer a{color:inherit}
+</style>
+<section class="band" id="bring">
+  <div class="wrap">
+    <h2>帶去醫院的東西</h2><p id="progress-text" class="muted" aria-live="polite">已完成 0 / 7</p><div class="progress-bar" aria-hidden="true"><span id="progress-fill"></span></div>
+    <ul class="bring">
+      <li><label><input type="checkbox" id="b0"><span>出門前先打電話問醫院：大便要怎麼帶</span></label></li>
+      <li><label><input type="checkbox" id="b1"><span>糯米的新鮮大便（挑軟的、沒沾砂）</span></label></li>
+      <li><label><input type="checkbox" id="b2"><span>貝果的新鮮大便（分開裝）</span></label></li>
+      <li><label><input type="checkbox" id="b3"><span>大便照片（含 12/7 帶血那次）</span></label></li>
+      <li><label><input type="checkbox" id="b4"><span>咳嗽樣發作影片及嘔吐紀錄</span></label></li>
+      <li><label><input type="checkbox" id="b5"><span>之前的藥袋，或兩家醫院的名字</span></label></li>
+      <li><label><input type="checkbox" id="b6"><span>貝果目前用的藥（含噴劑）</span></label></li>
+    </ul>
+    <p class="muted" style="margin-top:12px">為什麼要先問：直接活體抹片最好 30 分鐘內、未冷藏；PCR 等其他檢驗依承檢實驗室規定。先問院方，不必為了湊齊樣本延誤就醫。</p>
+  </div>
+</section>
+
+<section class="band" id="doctor"><div class="wrap"><details class="extra"><summary>完整病史時間軸與飲食（點開看）</summary>
+<ul class="history"><li><b>約一年前：</b>每一個多月一次少量鮮血，沒有反覆軟便。</li><li><b>10/4：</b>喉嚨沙啞，抗生素、抗病毒、益生菌及止吐藥約一週。</li><li><b>10 月中後：</b>另院治軟便一週，用藥正常，停 2～3 天復發；藥名未確認。</li><li><b>11 月初：</b>兩貓恢復自由接觸，共用砂盆。</li><li><b>11/15 左右：</b>糯米點寵愛 PLUS。</li><li><b>11/28、12/6：</b>咳嗽樣發作；11/29 吐乾糧一次。</li><li><b>12/1：</b>GI Biome 混舊乾糧約各半；原乾糧歐瑞健與皇家，仍吃汪喵星球雞、鴨、魚主食罐每日 106g，另有柴魚片與肉泥。</li><li><b>12/7：</b>成形軟便約 Purina 5 分、深褐色、較臭，末端有 1～2 滴鮮血。</li></ul></details>
+<div class="card doctor"><h2>給醫生看，一段話就好</h2><p id="vet-text">糯米，2 歲 2 個月曼赤肯公貓、已結紮，12/6 體重 3.2kg。過去一年約每一個多月有一次少量鮮血，但無反覆軟便。10/4 喉嚨沙啞服抗生素、抗病毒、益生菌及止吐藥一週，之後開始軟便；10 月中後另院服腸胃藥一週，期間正常，停藥 2～3 天復發，藥名未知。每日 1～2 次，成形濕軟、較臭，12/7 末端表面 1～2 滴鮮血；精神、食慾、喝水、排尿正常。與貝果同貓舍，11 月初共用砂盆，貝果便便正常、到家後尚未點驅蟲。糯米 11/15 左右點寵愛 PLUS，12/1 起 GI Biome 與舊乾糧各半，仍吃原主食罐及零食。想請醫師確認兩次用藥、評估毛滴蟲 PCR、Giardia、基礎糞檢與肛周、腹部及必要時直腸檢查，討論基本血檢與貝果糞檢。另有 11/28、12/6 咳嗽樣發作與 11/29 嘔吐，請一併評估。</p><button type="button" id="copy-vet">複製看診摘要</button><p id="copy-status" class="muted" aria-live="polite"></p></div></div></section>
+<footer>
+  <div class="wrap">
+    <p>這份是看診前的資料整理，不能取代獸醫的診斷，最後請以醫生判斷為準。</p>
+    <details class="extra"><summary>科學文獻與費用來源</summary><ul class="history"><li><a href="https://www.abcdcatsvets.org/guideline-for-trichomonosis/">ABCD 最新毛滴蟲指引</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/23838083/">Xenoulis 2013：104 隻貓病例</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11119535/">Gookin 2017：用藥後復發、採樣限制</a></li><li><a href="https://capcvet.org/guidelines/giardia/">CAPC Giardia 指引</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6054061/">抗生素與貓腸道菌相研究</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10229359/">ACVIM 2023 慢性腸病共識</a></li><li><a href="https://tpcvma.org.tw/download/">新北獸醫師公會收費</a></li><li><a href="https://addc.nchu.edu.tw/storage/newsresource/01KJYJNR9NME1DXJ7KD7H74NS4.pdf">中興大學 2026 收費表</a></li><li><a href="https://www.bioguardlabs.com/wp-content/uploads/2024/04/E16L003-T16-PCR%E9%80%81%E6%AA%A2%E5%96%AE.pdf">百衛 2024 PCR 定價</a></li></ul></details>
+  </div>
+</footer>
+
+<script>
+{
+  const KEY = 'nuomi-bring-final';
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { saved = {}; }
+  document.querySelectorAll('.bring input').forEach(function (box) {
+    if (saved[box.id]) box.checked = true;
+    box.addEventListener('change', function () {
+      saved[box.id] = box.checked;
+      try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+    });
+  });
+}
+function updateProgress(){let boxes=[...document.querySelectorAll('.bring input')],n=boxes.filter(b=>b.checked).length;document.getElementById('progress-text').textContent='已完成 '+n+' / '+boxes.length;document.getElementById('progress-fill').style.width=(100*n/boxes.length)+'%';}
+document.querySelectorAll('.bring input').forEach(b=>b.addEventListener('change',updateProgress));updateProgress();
+document.getElementById('copy-vet').addEventListener('click',async()=>{const t=document.getElementById('vet-text'),s=document.getElementById('copy-status');try{if(!navigator.clipboard)throw Error();await navigator.clipboard.writeText(t.textContent);s.textContent='已複製看診摘要。';}catch(e){const r=document.createRange();r.selectNodeContents(t);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(r);s.textContent='已選取摘要，請使用手機的拷貝功能。';}});
+</script>
+</body>
+</html>
